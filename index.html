@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calcilado Basica </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pagina">
+        <h1>Calculadora Basica</h1>
+    
+        <!-- Input do primeiro numero -->
+        <label for="num1" >Numero 1 :</label>
+        <input type="number" id="num1" placeholder="Digite o primeiro número" class="numeros" style="color: black;">
+        <br><br>
+    
+        <!-- Input do segundo numero -->
+        <label for="num2">Numero 2 :</label>
+        <input type="number" id="num2" placeholder="Digite o segundo número" class="numeros">
+        <br><br>
+
+        <button onclick="somar()" class="butao"> Calcular a Soma dos numeros </button>
+       <button onclick="subtrair()" class="butao"> Calcular a Subtração dos numeros </button>
+        <button onclick="multiplicar()" class="butao"> Calcular a Multiplicação dos numeros </button>
+        <button onclick="dividir()" class="butao"> Calcular a Divisão dos numeros </button>
+        <h1>Resultado</h1>
+        <p id="Resultado"></p>
+        <br>
+        <footer>Programação - Prof. Tiago Martins Rodrigues João - 2025</footer>
+    </div>
+
+    <script src="./index.js"></script>
+
+</body>
+</html>
